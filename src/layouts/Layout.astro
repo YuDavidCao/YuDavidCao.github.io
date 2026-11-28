@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import { NavBar } from "../components/navbar";
 import { Footer } from "../components/footer";
+import PostHog from "../components/posthog.astro";
 import { SITE } from "../config/site";
 
 const personSchema = {
@@ -50,6 +51,7 @@ const websiteSchema = {
       set:html={JSON.stringify(websiteSchema)}
     />
     <slot name="head" />
+    <PostHog />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
