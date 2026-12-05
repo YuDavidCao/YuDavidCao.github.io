@@ -283,7 +283,7 @@ analytics.track("application_started");`}
           </h2>
           <ul className="list-disc pl-6 mb-4">
             <li>
-              <a
+              <a className="text-sepia dark:text-dark-sepia underline"
                 href="https://stackoverflow.com/questions/41127479/es6-import-for-side-effects-meaning"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -292,7 +292,7 @@ analytics.track("application_started");`}
               </a>
             </li>
             <li>
-              <a
+              <a className="text-sepia dark:text-dark-sepia underline"
                 href="https://262.ecma-international.org/"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -301,7 +301,7 @@ analytics.track("application_started");`}
               </a>
             </li>
             <li>
-              <a
+              <a className="text-sepia dark:text-dark-sepia underline"
                 href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules"
                 target="_blank"
                 rel="noopener noreferrer"

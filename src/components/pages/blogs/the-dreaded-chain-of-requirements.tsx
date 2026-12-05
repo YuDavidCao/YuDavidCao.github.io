@@ -56,7 +56,7 @@ export function TheDreadedChainOfRequirements() {
           <h2 className={h2ClassName}>Requirements decide the outcome now</h2>
           <p className="mb-4">
             Last week I wrote about how{" "}
-            <a href="/blog/ai-solves-the-problem-you-describe-not-the-one-you-have">
+            <a className="text-sepia dark:text-dark-sepia underline" href="/blog/ai-solves-the-problem-you-describe-not-the-one-you-have">
               AI solves the problem you describe, not the one you have
             </a>
             . The model builds what it’s told, so whatever goes in decides what
@@ -173,7 +173,7 @@ export function TheDreadedChainOfRequirements() {
             about where the data comes from. When the original request traveled
             with each round, that number dropped by more than half. I wrote up
             the full experiment{" "}
-            <a href="/blog/i-played-telephone-with-ai-generated-requirements">
+            <a className="text-sepia dark:text-dark-sepia underline" href="/blog/i-played-telephone-with-ai-generated-requirements">
               here
             </a>
             .

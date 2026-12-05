@@ -67,7 +67,7 @@ export function KnownUnknownsGotCheapUnknownUnknownsDidnt() {
           <h2 className={h2ClassName}>The three boxes</h2>
           <p className="mb-4">
             There's an old way of sorting what you know, made famous by{" "}
-            <a href="https://en.wikipedia.org/wiki/There_are_unknown_unknowns">
+            <a className="text-sepia dark:text-dark-sepia underline" href="https://en.wikipedia.org/wiki/There_are_unknown_unknowns">
               a 2002 Pentagon press briefing
             </a>
             . Known knowns are things you know. Known unknowns are things you
@@ -154,7 +154,7 @@ export function KnownUnknownsGotCheapUnknownUnknownsDidnt() {
           </p>
           <p className="mb-4">
             I wrote before that{" "}
-            <a href="/blog/ai-solves-the-problem-you-describe-not-the-one-you-have">
+            <a className="text-sepia dark:text-dark-sepia underline" href="/blog/ai-solves-the-problem-you-describe-not-the-one-you-have">
               AI solves the problem you describe, not the one you have
             </a>
             . That post was about describing the problem wrong. This one is
@@ -180,13 +180,13 @@ export function KnownUnknownsGotCheapUnknownUnknownsDidnt() {
           <p className="mb-4">
             <strong>You can't judge the list.</strong> If monitoring shows up as
             item nine and you've never heard of it, it's just another line. In{" "}
-            <a href="/blog/common-problems-with-vibe-coding-and-how-to-avoid-them">
+            <a className="text-sepia dark:text-dark-sepia underline" href="/blog/common-problems-with-vibe-coding-and-how-to-avoid-them">
               Common Problems with Vibe Coding
             </a>{" "}
             I wrote that AI doesn't always know what it doesn't know. The same
             goes for the person prompting it, and a list doesn't fix that.
             Pranab Ghosh{" "}
-            <a href="https://pkghosh.wordpress.com/2025/07/19/known-known-known-unknown-and-unknown-unknown-for-llm-users/">
+            <a className="text-sepia dark:text-dark-sepia underline" href="https://pkghosh.wordpress.com/2025/07/19/known-known-known-unknown-and-unknown-unknown-for-llm-users/">
               used the same three boxes to sort LLM users
             </a>{" "}
             by how well they can judge what the model gives them. The less you
@@ -194,7 +194,7 @@ export function KnownUnknownsGotCheapUnknownUnknownsDidnt() {
           </p>
           <p className="mb-4">
             <strong>You have to think to ask.</strong> Anthropic's own{" "}
-            <a href="https://claude.com/blog/a-field-guide-to-claude-fable-finding-your-unknowns">
+            <a className="text-sepia dark:text-dark-sepia underline" href="https://claude.com/blog/a-field-guide-to-claude-fable-finding-your-unknowns">
               field guide on finding your unknowns
             </a>{" "}
             recommends a "blind spot pass": before you start, ask Claude what you
@@ -208,7 +208,7 @@ export function KnownUnknownsGotCheapUnknownUnknownsDidnt() {
             Broad prompts about your whole situation have the same catch. "I
             freelanced this year and I'm filing taxes, what should I know?"
             would probably surface deductions. Some people go further and{" "}
-            <a href="https://www.meplusmachine.com/p/how-to-get-exactly-what-you-want-even-when-you-don-t-know-what-to-ask">
+            <a className="text-sepia dark:text-dark-sepia underline" href="https://www.meplusmachine.com/p/how-to-get-exactly-what-you-want-even-when-you-don-t-know-what-to-ask">
               have AI interview them
             </a>{" "}
             before a task, to pull out what they forgot to say. Both work. But
@@ -272,7 +272,7 @@ export function KnownUnknownsGotCheapUnknownUnknownsDidnt() {
             <li>
               <strong>Before the prompt:</strong> you know which context matters
               and what's missing. In the cron job example from{" "}
-              <a href="/blog/ai-solves-the-problem-you-describe-not-the-one-you-have">
+              <a className="text-sepia dark:text-dark-sepia underline" href="/blog/ai-solves-the-problem-you-describe-not-the-one-you-have">
                 AI Solves the Problem You Describe
               </a>
               , a teammate asked for "a cron job that clears the Redis cache

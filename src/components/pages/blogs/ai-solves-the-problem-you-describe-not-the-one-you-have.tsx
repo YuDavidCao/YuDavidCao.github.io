@@ -228,7 +228,7 @@ export function AiSolvesTheProblemYouDescribeNotTheOneYouHave() {
           <p className="mb-4">
             I wrote more about keeping the context you give coding agents lean
             in{" "}
-            <a href="/blog/why-you-should-keep-documentation-minimal-when-working-with-coding-agents">
+            <a className="text-sepia dark:text-dark-sepia underline" href="/blog/why-you-should-keep-documentation-minimal-when-working-with-coding-agents">
               Why You Should Keep Documentation Minimal When Working with
               Coding Agents
             </a>
