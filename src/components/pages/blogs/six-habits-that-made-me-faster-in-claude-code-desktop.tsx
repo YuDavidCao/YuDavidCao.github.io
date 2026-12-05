@@ -191,7 +191,7 @@ export function SixHabitsThatMadeMeFasterInClaudeCodeDesktop() {
             above the prompt box, a notification when a session finishes, a
             slash command, a hook that runs when a tool is called. I wrote about
             five of mine in a{" "}
-            <a href={previousPostUrl} target="_blank" rel="noopener noreferrer">
+            <a className="text-sepia dark:text-dark-sepia underline" href={previousPostUrl} target="_blank" rel="noopener noreferrer">
               previous post
             </a>
             , so I won’t repeat the details here.

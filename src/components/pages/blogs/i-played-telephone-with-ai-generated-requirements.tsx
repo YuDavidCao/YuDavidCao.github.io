@@ -54,7 +54,7 @@ export function IPlayedTelephoneWithAiGeneratedRequirements() {
           </p>
           <p className="mb-4">
             I’ve written before that{" "}
-            <a href="/blog/ai-solves-the-problem-you-describe-not-the-one-you-have">
+            <a className="text-sepia dark:text-dark-sepia underline" href="/blog/ai-solves-the-problem-you-describe-not-the-one-you-have">
               AI solves the problem you describe, not the one you have
             </a>
             : whatever goes in decides what comes out. So what happens when the
@@ -65,7 +65,7 @@ export function IPlayedTelephoneWithAiGeneratedRequirements() {
           <p className="mb-4">
             That’s easy to claim. I wanted to measure it. The scripts, every
             raw output and the numbers are in{" "}
-            <a href={repoUrl}>requirements-telephone</a> on GitHub.
+            <a className="text-sepia dark:text-dark-sepia underline" href={repoUrl}>requirements-telephone</a> on GitHub.
           </p>
 
           <h2 className={h2ClassName}>The setup</h2>
@@ -400,7 +400,7 @@ export function IPlayedTelephoneWithAiGeneratedRequirements() {
           <h2 className={h2ClassName}>Try it yourself</h2>
           <p className="mb-4">
             One run is nine chats, and any chat model will do. If you’d rather
-            script it, the <a href={repoUrl}>repo</a> has the exact prompts and
+            script it, the <a className="text-sepia dark:text-dark-sepia underline" href={repoUrl}>repo</a> has the exact prompts and
             a runner for the Claude Code CLI. Or pick a real request from your
             own work, write down the context only you know, and run Chain A,
             Chain B and the control with the prompts above. If your results look
