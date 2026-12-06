@@ -1,3 +1,4 @@
+import { BlogFooter } from "../../blogs/blog-footer";
 import { BlogHeader } from "../../blogs/BlogHeader";
 import { BlogLayout } from "../../blogs/BlogLayout";
 
@@ -6,6 +7,8 @@ const title = "Known Unknowns Got Cheap. Unknown Unknowns Didn't.";
 const route = "known-unknowns-got-cheap-unknown-unknowns-didnt";
 const imgBase = `/${route}`;
 const heroImg = `${imgBase}/hero.png`;
+const mediumUrl =
+  "https://medium.com/@yu.cao20041208/known-unknowns-got-cheap-unknown-unknowns-didnt-cb036e6fe083";
 
 const description =
   "AI made known unknowns cheap to answer. Unknown unknowns still cost you, because you can't prompt for something you don't know exists.";
@@ -40,7 +43,7 @@ export function KnownUnknownsGotCheapUnknownUnknownsDidnt() {
       <BlogLayout>
         <BlogHeader
           title={title}
-          date="November 24, 2026"
+          date="December 6, 2026"
           heroImgSrc={heroImg}
           heroImgAlt="A lamp lights up known knowns; around it, faint labels of known unknowns; beyond, nearly invisible unknown unknowns"
         />
@@ -377,6 +380,7 @@ export function KnownUnknownsGotCheapUnknownUnknownsDidnt() {
             and who remembers to ask at the right moment.
           </p>
         </article>
+        <BlogFooter url={mediumUrl} />
       </BlogLayout>
     </>
   );
