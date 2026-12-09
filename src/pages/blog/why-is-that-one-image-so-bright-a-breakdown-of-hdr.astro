@@ -1,0 +1,11 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import "../../styles/global.css";
+import { WhyIsThatOneImageSoBrightABreakdownOfHdr as WhyIsThatOneImageSoBrightABreakdownOfHdrPage } from "../../components/pages/blogs/why-is-that-one-image-so-bright-a-breakdown-of-hdr";
+import BlogSEO from "../../components/seo/BlogSEO.astro";
+---
+
+<Layout>
+  <BlogSEO slot="head" route="why-is-that-one-image-so-bright-a-breakdown-of-hdr" />
+  <WhyIsThatOneImageSoBrightABreakdownOfHdrPage client:only="react" />
+</Layout>
