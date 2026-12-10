@@ -157,7 +157,7 @@ export function WhyIsThatOneImageSoBrightABreakdownOfHdr() {
             it uses the headroom. The image is not making the page dimmer. It is
             going brighter than the page is allowed to.
           </p>
-          <p className="mb-4">Getting there takes four ingredients:</p>
+          <p className="mb-4">HDR usually comes with four ingredients:</p>
           <ul className={listClassName}>
             <li>
               <strong>Transfer function:</strong> SDR uses gamma (sRGB, Rec.
@@ -168,7 +168,9 @@ export function WhyIsThatOneImageSoBrightABreakdownOfHdr() {
               Display P3 or Rec. 2020.
             </li>
             <li>
-              <strong>Bit depth:</strong> SDR is 8-bit. HDR is 10-bit or more.
+              <strong>Bit depth:</strong> SDR is typically 8-bit. HDR video is
+              typically 10-bit or more, but a gain-map photo can be an 8-bit
+              image plus an 8-bit gain map.
             </li>
             <li>
               <strong>Metadata:</strong> SDR has none. HDR has static (HDR10) or
@@ -202,15 +204,21 @@ export function WhyIsThatOneImageSoBrightABreakdownOfHdr() {
 
           <h2 className={h2ClassName}>Rendering HDR</h2>
           <p className="mb-4">
-            A display with headroom does not hand it out by default. You have to
-            ask, and how you ask depends on whether you are showing an image or
-            drawing pixels yourself.
+            A display with headroom does not always hand it out by default.
+            Native views, and anything you draw yourself, have to ask for it.
+            Web images are the exception: they show as HDR unless something
+            limits them.
           </p>
 
           <h3 className={h3ClassName}>Showing an HDR image</h3>
           <p className="mb-4">On iOS 17 and later:</p>
           <CodeBlock language="swift" code={showImageSwiftCode} />
-          <p className="mb-4">On the web:</p>
+          <p className="mb-4">
+            On the web an HDR image needs no opt-in, because{" "}
+            <InlineCode>dynamic-range-limit</InlineCode> starts at{" "}
+            <InlineCode>no-limit</InlineCode>. You only write it to lift a limit
+            set higher up the page:
+          </p>
           <CodeBlock language="css" code={showImageCssCode} />
           <p className="mb-4">
             <InlineCode>dynamic-range-limit</InlineCode> shipped in Chrome 136.
