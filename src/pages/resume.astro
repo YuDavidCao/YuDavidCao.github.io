@@ -1,0 +1,15 @@
+---
+import Resume from "../components/pages/Resume.astro";
+import Layout from "../layouts/Layout.astro";
+import SiteSEO from "../components/seo/SiteSEO.astro";
+---
+
+<Layout>
+  <SiteSEO
+    slot="head"
+    title="David Cao's Resume"
+    description="Experience, projects, and skills of David Cao, a software engineer and Computer Science student at the University of Virginia"
+    path="/resume"
+  />
+  <Resume />
+</Layout>

@@ -1,0 +1,115 @@
+---
+import resume from "../../data/resume.json";
+
+interface Entry {
+  title: string;
+  org?: string;
+  dates: string;
+  links?: { label: string; url: string }[];
+  bullets: string[];
+}
+
+const PDF_PATH = "/Yu_Cao_Resume.pdf";
+const sections: { heading: string; entries: Entry[] }[] = [
+  { heading: "Experience", entries: resume.experience },
+  { heading: "Projects & Extracurriculars", entries: resume.projects },
+];
+const { education, certifications, skills } = resume;
+
+const headingClass =
+  "font-serif text-2xl font-semibold text-ink dark:text-dark-ink border-b border-paper-dark dark:border-dark-paper-elevated pb-2 mb-6";
+const titleClass = "font-serif text-lg font-semibold text-ink dark:text-dark-ink";
+const datesClass = "font-mono text-xs text-ink-faded dark:text-dark-ink-faded sm:shrink-0";
+const rowClass = "flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 sm:gap-6";
+const bodyClass = "font-body text-ink-light dark:text-dark-ink-light leading-relaxed";
+---
+
+<div class="w-full max-w-3xl py-24 px-6">
+  <header class="flex flex-col items-center text-center">
+    <p class="text-ink-muted dark:text-dark-ink-muted text-sm uppercase tracking-[0.2em] mb-4 font-mono">
+      Yu (David) Cao
+    </p>
+    <h1 class="font-serif text-3xl md:text-4xl font-semibold text-ink dark:text-dark-ink mb-4">
+      Resume
+    </h1>
+    <div class="vintage-divider mb-8 w-48">
+      <span class="flourish">✦</span>
+    </div>
+    <div class="flex gap-4 justify-center flex-wrap mb-16">
+      <a href={PDF_PATH} target="_blank" class="btn-vintage text-ink dark:text-dark-ink">
+        View PDF
+      </a>
+      <a href="/contacts" class="btn-vintage text-ink dark:text-dark-ink">Get in Touch</a>
+    </div>
+  </header>
+
+  <section class="mb-12">
+    <h2 class={headingClass}>Education</h2>
+    <div class={rowClass}>
+      <h3 class={titleClass}>{education.school}</h3>
+      <p class={datesClass}>{education.dates}</p>
+    </div>
+    <p class:list={[bodyClass, "italic"]}>{education.degree}, GPA {education.gpa}</p>
+    <p class:list={[bodyClass, "mt-2 text-sm"]}>Relevant coursework: {education.coursework}</p>
+  </section>
+
+  <section class="mb-12">
+    <h2 class={headingClass}>Skills & Certificates</h2>
+    <dl class="space-y-3">
+      {
+        skills.map((group) => (
+          <div class="sm:grid sm:grid-cols-[13rem_1fr] sm:gap-4">
+            <dt class="font-body font-semibold text-ink dark:text-dark-ink">{group.label}</dt>
+            <dd class={bodyClass}>{group.items.join(", ")}</dd>
+          </div>
+        ))
+      }
+      <div class="sm:grid sm:grid-cols-[13rem_1fr] sm:gap-4">
+        <dt class="font-body font-semibold text-ink dark:text-dark-ink">Certifications</dt>
+        {
+          certifications.map((cert) => (
+            <dd class:list={[bodyClass, "sm:col-start-2"]}>
+              <a href={cert.url} target="_blank" rel="noopener noreferrer" class="link-vintage">
+                {cert.name}
+              </a>{" "}
+              ({cert.date})
+            </dd>
+          ))
+        }
+      </div>
+    </dl>
+  </section>
+
+  {
+    sections.map(({ heading, entries }) => (
+      <section class="mb-12 last:mb-0">
+        <h2 class={headingClass}>{heading}</h2>
+        <div class="space-y-8">
+          {entries.map((entry) => (
+            <article>
+              <div class={rowClass}>
+                <h3 class={titleClass}>{entry.title}</h3>
+                <p class={datesClass}>{entry.dates}</p>
+              </div>
+              {(entry.org || entry.links) && (
+                <p class:list={[bodyClass, "flex flex-wrap gap-x-4 text-sm"]}>
+                  {entry.org && <span class="italic">{entry.org}</span>}
+                  {entry.links?.map((link) => (
+                    <a href={link.url} target="_blank" rel="noopener noreferrer" class="link-vintage">
+                      {link.label}
+                    </a>
+                  ))}
+                </p>
+              )}
+              <ul class:list={[bodyClass, "list-disc pl-5 mt-2 space-y-1"]}>
+                {entry.bullets.map((bullet) => (
+                  <li>{bullet}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))
+  }
+</div>
