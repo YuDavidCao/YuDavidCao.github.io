@@ -58,9 +58,9 @@
         { "label": "minddo.ai", "url": "https://minddo.ai" }
       ],
       "bullets": [
-        "Built coervernw.com, serving 1000+ users",
-        "CoerverNW: designed a PostgreSQL schema with 60+ tables, with payment paths running inside database transactions so balances stay correct under concurrent writes",
-        "Built minddo.ai, a CS tutoring platform serving 1000+ users"
+        "Built coervernw.com, a soccer training website with admin tools, a student/parent portal, and payment processing",
+        "CoerverNW: designed a PostgreSQL schema with payment paths running inside database transactions so balances stay correct under concurrent writes",
+        "Built minddo.ai, an education platform for computer science tutoring with trial booking, enrollment, and billing"
       ]
     },
     {
