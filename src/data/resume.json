@@ -1,0 +1,108 @@
+{
+  "education": {
+    "school": "University of Virginia",
+    "degree": "Bachelor of Science in Computer Science",
+    "gpa": "3.94",
+    "dates": "Aug 2024 – Expected December 2027",
+    "coursework": "Software Engineering, Software Development Essentials, Computer Systems and Organization, Data Structures and Algorithms, Advanced Algorithms & Implementations, Reinforcement Learning, Natural Language Processing"
+  },
+  "certifications": [
+    {
+      "name": "AWS Certified Solutions Architect – Associate",
+      "url": "https://www.credly.com/badges/67cc91fc-47d4-4e50-8c75-8aea88cf2c21",
+      "date": "Dec 2026"
+    }
+  ],
+  "skills": [
+    {
+      "label": "Languages",
+      "items": ["Python", "TypeScript", "JavaScript", "Java", "C++", "SQL", "Swift", "Dart", "HTML", "CSS"]
+    },
+    {
+      "label": "Frameworks & Libraries",
+      "items": ["React", "Next.js", "Node.js (NestJS)", "Django", "Flask", "FastAPI", "Flutter", "SwiftUI", "Tailwind CSS"]
+    },
+    {
+      "label": "Databases & Cloud",
+      "items": ["PostgreSQL", "MongoDB", "Supabase", "Firebase", "AWS", "Azure", "Google Cloud", "Stripe"]
+    },
+    {
+      "label": "Developer Tools",
+      "items": ["Git", "GitHub Actions", "CI/CD", "Docker", "Linux", "Playwright", "Vitest", "Jira", "Claude Code", "Cursor"]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Undergraduate Research Assistant",
+      "org": "ORCL, University of Virginia",
+      "dates": "Sep 2026 – Present",
+      "bullets": ["Building iOS applications in Swift, integrating ARKit and the RoomPlan API for 3D room scanning"]
+    },
+    {
+      "title": "Software Engineer Intern",
+      "org": "Transcarent, Seattle, WA",
+      "dates": "May 2026 – Aug 2026",
+      "bullets": [
+        "Leveraged LLMs to migrate 3000+ legacy Enzyme tests to React Testing Library, saving 1000+ engineering hours",
+        "Shipped 5+ new client-facing features with React including medical notes, client alerts, and more, used by 1000+ frontline care advocates serving 2 million+ members",
+        "Built an automated release pipeline for internal component libraries with AI codeword detection integrated across Slack and Confluence to streamline release tracking",
+        "Utilized AI and static analysis tools to identify and remove 100+ dead files, 13000+ lines of dead code, and 7 unused dependencies, improving code maintainability and reducing technical debt"
+      ]
+    },
+    {
+      "title": "Freelance Software Engineer",
+      "org": "Independent, Remote",
+      "dates": "Sep 2025 – Present",
+      "links": [
+        { "label": "coervernw.com", "url": "https://coervernw.com" },
+        { "label": "minddo.ai", "url": "https://minddo.ai" }
+      ],
+      "bullets": [
+        "Built coervernw.com, serving 1000+ users",
+        "CoerverNW: designed a PostgreSQL schema with 60+ tables, with payment paths running inside database transactions so balances stay correct under concurrent writes",
+        "Built minddo.ai, a CS tutoring platform serving 1000+ users"
+      ]
+    },
+    {
+      "title": "Full Stack Developer",
+      "org": "McIntire School of Commerce, University of Virginia",
+      "dates": "Oct 2025 – May 2026",
+      "bullets": [
+        "Engineered a customizable AI agent system with persona-based interactions serving 1,500+ students using Next.js, Azure AI Foundry, and Azure Cosmos DB",
+        "Built an admin dashboard in React, enabling persona configuration, usage monitoring, and conversation history review"
+      ]
+    },
+    {
+      "title": "AI Software Engineer Intern",
+      "org": "ChapterOne, Remote",
+      "dates": "May 2025 – Aug 2025",
+      "bullets": [
+        "Developed an AI-powered CRM system that reduced 75% of manual workflow for 100+ business clients",
+        "Engineered a comprehensive backend service to automate business operations using TypeScript, NestJS, and Prisma"
+      ]
+    },
+    {
+      "title": "Software Engineer & Coding Instructor",
+      "org": "Coding Minds Academy, Remote",
+      "dates": "Aug 2023 – Present",
+      "bullets": ["Helped publish 100+ applications to the Apple App Store and Google Play Store using Flutter and Firebase"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "FlowWrite",
+      "dates": "Aug 2025 – Apr 2026",
+      "links": [{ "label": "flowwrite.ai", "url": "https://flowwrite.ai" }],
+      "bullets": [
+        "Built a rich text editor with real-time multi-user editing (Yjs CRDTs over WebSockets), AI tab completion, role-based sharing, and version history across 41 API routes"
+      ]
+    },
+    {
+      "title": "Project Manager",
+      "org": "Project Code",
+      "dates": "Sep 2024 – May 2025",
+      "links": [{ "label": "linearplot3d.web.app", "url": "https://linearplot3d.web.app" }],
+      "bullets": ["Led a team of 10 developers to build an interactive 3D math visualization platform using React and JavaScript"]
+    }
+  ]
+}

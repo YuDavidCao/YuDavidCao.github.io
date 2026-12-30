@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 const navItems = [
   { href: "/", label: "Home" },
   { href: "/projects", label: "Projects" },
+  { href: "/resume", label: "Resume" },
   { href: "/contacts", label: "Contact" },
   { href: "/blogs", label: "Journal" },
 ];
@@ -55,7 +56,7 @@ export function NavBar() {
           : "bg-transparent"
       }`}
     >
-      <div className="w-full max-w-4xl px-6 flex items-center justify-between">
+      <div className="w-full max-w-4xl px-4 sm:px-6 flex items-center justify-between">
         {/* Logo/Brand */}
         <a
           href="/"
@@ -65,7 +66,7 @@ export function NavBar() {
         </a>
 
         {/* Navigation Links */}
-        <ul className="flex gap-8 text-sm font-body text-ink-light dark:text-dark-ink-light">
+        <ul className="flex gap-2.5 sm:gap-8 text-xs sm:text-sm font-body text-ink-light dark:text-dark-ink-light">
           {navItems.map((item) => (
             <li key={item.href}>
               <a
