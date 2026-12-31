@@ -1,6 +1,22 @@
 {
   "blogs": [
     {
+      "id": 31,
+      "route": "ten-claude-code-skills-that-made-me-faster",
+      "title": "Ten Claude Code Skills That Made Me Faster",
+      "content": "Ten Claude Code skills and when to use each. full-send takes a change to a merged PR without asking to commit, open a PR or merge; full-stop does the same but leaves the merge to you. Both come from Theo's tstack, used here through cstack, a fork that reviews with a second Claude instead of GPT. Four archive skills keep a sidebar of ten or more threads under control: check-archive only says whether a thread is done, if-archive archives it if it is, to-archive finishes what is left without archiving, and force-archive finishes and archives. Done means every request is finished and checked, no question is waiting, nothing is still running, nothing is uncommitted, unpushed or in an open PR, and nothing worth keeping exists only in a worktree. summary gives the gist of a thread to recover from context switching. export saves a whole thread as one Markdown file for sharing or for analyzing how it developed; check it for keys before sending it. explore pushes Claude to be more exploratory on open-ended questions. retro looks back over a time frame such as 7d and gives a gist and up to three suggestions. Bonus: put your own skills in a small plugin named mine so they share the mine: prefix and are easy to find.",
+      "summary": "The Claude Code skills I use to ship without hand-holding, close finished threads, catch up on old ones, and look back at how I work.",
+      "readMoreUrl": "https://medium.com/@yu.cao20041208/ten-claude-code-skills-that-made-me-faster-d9be34a3bf1b",
+      "tags": [
+        "AI",
+        "Claude Code",
+        "Productivity",
+        "Technical"
+      ],
+      "date": "2026-12-31T00:00:00-05:00",
+      "image": "/ten-claude-code-skills-that-made-me-faster/hero.png"
+    },
+    {
       "id": 30,
       "route": "why-is-that-one-image-so-bright-a-breakdown-of-hdr",
       "title": "Why Is That One Image So Bright? A Breakdown of HDR",
