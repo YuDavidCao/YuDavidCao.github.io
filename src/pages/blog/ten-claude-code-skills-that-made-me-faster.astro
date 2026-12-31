@@ -1,0 +1,11 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import "../../styles/global.css";
+import { TenClaudeCodeSkillsThatMadeMeFaster as TenClaudeCodeSkillsThatMadeMeFasterPage } from "../../components/pages/blogs/ten-claude-code-skills-that-made-me-faster";
+import BlogSEO from "../../components/seo/BlogSEO.astro";
+---
+
+<Layout>
+  <BlogSEO slot="head" route="ten-claude-code-skills-that-made-me-faster" />
+  <TenClaudeCodeSkillsThatMadeMeFasterPage client:only="react" />
+</Layout>
